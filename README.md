@@ -1,6 +1,15 @@
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,40:1a0a3d,70:2d1060,100:0d0d0d&height=200&section=header&text=Sohan%20&fontSize=72&fontColor=e8d5ff&animation=fadeIn&fontAlignY=40&desc=ML%20Engineer%20·%20Computer%20Vision%20·%20GenAI%20Builder&descAlignY=62&descSize=16&descColor=9d7fea" width="100%"/>
+
+<a href="https://drive.google.com/file/d/1r0y9c6ZDU5RoV9AXsm8wXavfsCDsKyBi/view?usp=drive_link">
+  <img src="https://img.shields.io/badge/VIEW%20RESUME-7C3AED?style=for-the-badge&logo=readdotcv&logoColor=white" height="40" alt="View Resume"/>
+</a>
+&nbsp;&nbsp;
+<a href="https://linkedin.com/in/sohan10012">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="40" alt="LinkedIn"/>
+</a>
 
 </div>
 
@@ -16,7 +25,7 @@ sohan = {
     "education" : "B.E. Information Science — DSCE (2027)",
     "focus"     : ["ML / Deep Learning", "Computer Vision",
                    "Generative AI", "Edge AI / IoT"],
-    "currently" : "Interning @ Studio Ilios ",
+    "currently" : "Interning @ Studio Ilios",
     "learning"  : "LangGraph · Agentic Systems · MCP",
     "ask_me"    : "ML · GenAI · CV · Python · FastAPI",
     "contact"   : "sohank10012@gmail.com",
@@ -76,6 +85,7 @@ sohan = {
 ![](https://github-readme-stats.vercel.app/api?username=sohan10012&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=sohan10012&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=sohan10012&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
 </div>
 
 <br/>
@@ -99,6 +109,10 @@ sohan = {
 
 <div align="center">
 
+<a href="https://drive.google.com/file/d/1r0y9c6ZDU5RoV9AXsm8wXavfsCDsKyBi/view?usp=drive_link">
+  <img src="https://img.shields.io/badge/Resume-7C3AED?style=for-the-badge&logo=readdotcv&logoColor=white" height="38" alt="Resume"/>
+</a>
+&nbsp;&nbsp;
 <a href="https://linkedin.com/in/sohan10012">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="38"/>
 </a>
@@ -123,12 +137,10 @@ sohan = {
 
 <br/>
 
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sohan10012&label=PROFILE%20VIEWS&color=6366f1&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=sohan10012&label=PROFILE%20VIEWS&color=6366f1&style=for-the-badge" alt="Profile Views"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,40:1a0a3d,70:2d1060,100:0d0d0d&height=100&section=footer" width="100%"/>
-
 
 </div>
